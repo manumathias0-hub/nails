@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mara Alves Nails | Nail Designer em Sobradinho - DF</title>
+<meta name="description" content="Mara Alves Nails, nail designer em Sobradinho - DF: alongamento em fibra de vidro, molde F1, banho de gel, blindagem, acrílico e pedicure em gel. Agende pelo WhatsApp.">
+<!-- Open Graph: troque pelo endereço completo da foto depois de publicar (ex.: https://seusite.com.br/foto1.jpg) -->
+<meta property="og:title" content="Mara Alves Nails | Nail Designer em Sobradinho - DF">
+<meta property="og:description" content="Fibra de vidro, molde F1, banho de gel e pedicure em gel. Atendimento com hora marcada.">
+<meta property="og:image" content="foto1.jpg">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<!-- Favicon: flor de lótus -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 48'%3E%3Cg fill='%23C48B7A'%3E%3Cpath d='M32 3C41 14 41 31 32 43 23 31 23 14 32 3Z'/%3E%3Cpath d='M32 43C17 41 7 31 5 17 18 19 27 28 32 43Z' opacity='.8'/%3E%3Cpath d='M32 43C47 41 57 31 59 17 46 19 37 28 32 43Z' opacity='.8'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
+
+<style>
+/* ===== CORES (edite aqui) ===== */
+:root{
+  --creme:#FBF4EE;        /* fundo creme */
+  --rosa-claro:#F8E9E6;   /* fundo rosa bem claro */
+  --rosa:#E8B9B6;         /* rosa principal */
+  --rosa-forte:#A55D66;   /* botões (bom contraste com branco) */
+  --rosegold:#C48B7A;     /* detalhes rose gold */
+  --dourado:#DDB894;      /* dourado suave */
+  --texto:#5B3B3B;        /* marrom rosado escuro (nunca preto) */
+  --texto-suave:#7A5A5A;
+  --branco:#FFFFFF;
+  --sombra:0 10px 30px rgba(196,139,122,.22); /* sombra rosada suave */
+  --raio:20px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:'Jost',sans-serif;color:var(--texto);background:var(--creme);line-height:1.6;font-size:17px;overflow-x:hidden;padding-bottom:70px}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:'Cormorant Garamond',serif;line-height:1.15;font-weight:600}
+h2{font-size:clamp(2rem,6vw,2.8rem)}
+.script{font-family:'Pinyon Script',cursive;color:var(--rosegold);font-size:1.7rem;display:block}
+.container{width:100%;max-width:1120px;margin:0 auto;padding:0 20px}
+section{padding:64px 0}
+.fundo-rosa{background:var(--rosa-claro)}
+.titulo-secao{text-align:center;max-width:620px;margin:0 auto 36px}
+.titulo-secao p{color:var(--texto-suave);margin-top:10px}
+/* divisor com lótus */
+.divisor{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:12px;color:var(--rosegold)}
+.divisor::before,.divisor::after{content:"";height:1px;width:60px;background:linear-gradient(90deg,transparent,var(--rosegold))}
+.divisor::after{transform:scaleX(-1)}
+.lotus{width:34px;height:26px;fill:currentColor}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 26px;border-radius:999px;font:500 1rem 'Jost',sans-serif;text-decoration:none;border:2px solid var(--rosa-forte);cursor:pointer;transition:.25s}
+.btn-principal{background:var(--rosa-forte);color:var(--branco);box-shadow:var(--sombra)}
+.btn-principal:hover{background:#8F4D56;transform:translateY(-2px)}
+.btn-contorno{background:transparent;color:var(--rosa-forte)}
+.btn-contorno:hover{background:var(--rosa-forte);color:var(--branco)}
+:focus-visible{outline:3px solid var(--rosegold);outline-offset:3px}
+
+/* ===== CABEÇALHO ===== */
+header{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(251,244,238,.94);backdrop-filter:blur(8px);border-bottom:1px solid rgba(196,139,122,.3)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--rosegold)}
+.logo span{font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:700;color:var(--texto)}
+.menu{display:none;list-style:none;gap:22px}
+.menu a{text-decoration:none;font-weight:500;font-size:.95rem}
+.menu a:hover{color:var(--rosa-forte)}
+.nav .btn{display:none;min-height:42px;padding:8px 20px}
+.hamb{background:none;border:0;width:48px;height:48px;cursor:pointer;color:var(--texto);font-size:1.7rem}
+.menu.aberto{display:flex;flex-direction:column;position:absolute;top:68px;left:0;right:0;background:var(--creme);padding:16px 24px 24px;box-shadow:var(--sombra)}
+.menu.aberto a{display:block;padding:10px 0;font-size:1.1rem}
+
+/* ===== INÍCIO ===== */
+#inicio{padding-top:112px;background:radial-gradient(circle at 80% 40%,rgba(232,185,182,.45),transparent 55%),var(--creme)}
+.hero{display:grid;gap:36px;align-items:center}
+.selo{display:inline-block;background:var(--branco);border:1px solid var(--dourado);color:var(--rosegold);padding:6px 16px;border-radius:999px;font-size:.85rem;font-weight:500;margin-bottom:16px}
+.hero h1{font-size:clamp(2.6rem,9vw,4.2rem);margin-bottom:16px}
+.hero p{color:var(--texto-suave);max-width:520px;margin-bottom:24px}
+.botoes{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:22px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{background:var(--rosa-claro);border-radius:999px;padding:6px 14px;font-size:.88rem}
+/* COMO FICA: unha grande em arco + retrato redondo sobreposto */
+.fotos{position:relative;max-width:470px;margin:0 auto;width:100%}
+.foto-unha{width:100%;aspect-ratio:4/5;object-fit:cover;
+  object-position:68% center; /* empurra ela pra esquerda */
+  border-radius:235px 235px 28px 28px;
+  border:7px solid var(--branco);box-shadow:var(--sombra);background:var(--rosa)}
+.foto-mara{position:absolute;left:-34px;bottom:34px;width:158px;height:158px;
+  object-fit:cover;object-position:center 22%; /* enquadra o rosto dela no círculo */
+  border-radius:50%;border:6px solid var(--branco);box-shadow:var(--sombra);background:var(--rosa)}
+.agenda{position:absolute;right:-10px;bottom:-18px;background:var(--branco);
+  border-radius:18px;box-shadow:var(--sombra);padding:12px 18px}
+.agenda small{display:block;text-transform:uppercase;letter-spacing:.1em;
+  font-size:.68rem;font-weight:600;color:var(--rosa-forte)}
+.agenda strong{font-family:'Cormorant Garamond',serif;font-size:1.35rem;line-height:1.1}
+@media(max-width:767px){
+  .foto-mara{left:6px;width:128px;height:128px}
+  .agenda{right:6px}
+}
+
+/* ===== SERVIÇOS e PROBLEMAS ===== */
+.grade{display:grid;gap:20px}
+.card{background:var(--branco);border-radius:var(--raio);padding:26px;box-shadow:var(--sombra);border:1px solid rgba(221,184,148,.4);display:flex;flex-direction:column;gap:10px}
+.card h3{font-size:1.5rem}
+.card p{color:var(--texto-suave);flex:1}
+.meta{font-size:.9rem;color:var(--rosegold);font-weight:500}
+.preco{font-weight:600}
+.card .btn{margin-top:6px}
+
+/* ===== GALERIA ===== */
+.filtros{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:26px}
+.filtro{min-height:44px;padding:8px 18px;border-radius:999px;border:1px solid var(--rosegold);background:var(--branco);color:var(--texto);font:500 .95rem 'Jost',sans-serif;cursor:pointer}
+.filtro.ativo{background:var(--rosa-forte);color:var(--branco);border-color:var(--rosa-forte)}
+.galeria{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.foto{position:relative;border-radius:16px;overflow:hidden;cursor:pointer;aspect-ratio:1;background:linear-gradient(135deg,var(--rosa),var(--dourado));border:0;padding:0;box-shadow:var(--sombra)}
+.foto img{width:100%;height:100%;object-fit:cover;transition:.4s}
+.foto:hover img{transform:scale(1.05)}
+.foto span{position:absolute;left:0;right:0;bottom:0;padding:18px 10px 8px;color:var(--branco);font-size:.85rem;background:linear-gradient(transparent,rgba(91,59,59,.75));text-align:left}
+.lightbox{position:fixed;inset:0;background:rgba(91,59,59,.88);display:none;align-items:center;justify-content:center;z-index:100;padding:20px}
+.lightbox.aberto{display:flex}
+.lightbox img{max-height:82vh;border-radius:16px}
+.lightbox button{position:absolute;top:14px;right:18px;background:var(--branco);border:0;width:48px;height:48px;border-radius:50%;font-size:1.5rem;cursor:pointer;color:var(--texto)}
+
+/* ===== SOBRE ===== */
+.sobre{display:grid;gap:32px;align-items:center}
+.sobre img{border-radius:var(--raio);box-shadow:var(--sombra);width:100%;max-width:420px;margin:0 auto;aspect-ratio:4/5;object-fit:cover;background:var(--rosa)}
+.sobre p{margin:14px 0;color:var(--texto-suave)}
+.difs{display:grid;gap:14px;margin-top:20px}
+.dif{background:var(--branco);border-left:4px solid var(--rosegold);border-radius:12px;padding:14px 18px}
+.dif strong{font-family:'Cormorant Garamond',serif;font-size:1.25rem}
+
+/* ===== AGENDAMENTO ===== */
+.passos{display:grid;gap:16px;margin-bottom:36px}
+.passo{text-align:center;padding:10px}
+.passo b{display:flex;align-items:center;justify-content:center;width:52px;height:52px;margin:0 auto 10px;border-radius:50%;background:var(--rosa-forte);color:var(--branco);font:600 1.4rem 'Cormorant Garamond',serif}
+form{background:var(--branco);border-radius:var(--raio);padding:26px;box-shadow:var(--sombra);max-width:600px;margin:0 auto;display:grid;gap:16px}
+label{font-weight:500;font-size:.95rem;display:grid;gap:6px}
+input,select,textarea{font:inherit;color:var(--texto);padding:12px 14px;border:1px solid var(--dourado);border-radius:12px;background:var(--creme);width:100%;min-height:48px}
+textarea{min-height:90px;resize:vertical}
+.duas{display:grid;gap:16px}
+
+/* ===== LOCAL ===== */
+.local{display:grid;gap:28px}
+.mapa{position:relative;border-radius:var(--raio);overflow:hidden;box-shadow:var(--sombra);height:380px;width:100%}
+.mapa iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+.contatos{display:flex;flex-direction:column;gap:12px;margin-top:18px}
+
+/* ===== FAQ ===== */
+details{background:var(--branco);border-radius:14px;margin:0 auto 12px;max-width:760px;box-shadow:var(--sombra);padding:4px 20px}
+summary{cursor:pointer;font-weight:500;padding:14px 0;min-height:48px;list-style:none}
+summary::after{content:"+";float:right;color:var(--rosegold);font-size:1.4rem}
+details[open] summary::after{content:"–"}
+details p{padding-bottom:14px;color:var(--texto-suave)}
+
+/* ===== RODAPÉ ===== */
+footer{background:var(--texto);color:var(--creme);padding:40px 0 30px;text-align:center}
+footer .logo{justify-content:center;color:var(--dourado)}
+footer .logo span{color:var(--creme)}
+footer ul{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;margin:18px 0}
+footer a{text-decoration:none}
+footer small{opacity:.8;display:block;margin-top:14px}
+
+/* ===== FLUTUANTES ===== */
+.wa-flutuante{position:fixed;right:16px;bottom:84px;z-index:60;width:58px;height:58px;border-radius:50%;background:#2F8F5B;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.wa-flutuante svg{width:30px;height:30px;fill:#fff}
+.barra-fixa{position:fixed;left:0;right:0;bottom:0;z-index:55;background:var(--creme);padding:10px 16px;border-top:1px solid var(--dourado)}
+.barra-fixa .btn{width:100%}
+
+/* ===== TELAS MAIORES ===== */
+@media(min-width:768px){
+  body{padding-bottom:0}
+  .barra-fixa{display:none}
+  .wa-flutuante{bottom:24px}
+  .menu{display:flex}.nav .btn{display:inline-flex}.hamb{display:none}
+  .hero{grid-template-columns:1.05fr .95fr}
+  .grade{grid-template-columns:repeat(2,1fr)}
+  .galeria{grid-template-columns:repeat(3,1fr);gap:18px}
+  .sobre{grid-template-columns:.8fr 1.2fr}
+  .passos{grid-template-columns:repeat(3,1fr)}
+  .duas{grid-template-columns:1fr 1fr}
+  .local{grid-template-columns:1fr 1.2fr;align-items:center}
+}
+@media(min-width:1000px){.grade.tres{grid-template-columns:repeat(3,1fr)}.grade.quatro{grid-template-columns:repeat(4,1fr)}.menu{gap:16px}}
+</style>
+</head>
+<body>
+
+<!-- Desenho da flor de lótus (reutilizado com <use href="#lotus">) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="lotus" viewBox="0 0 64 48">
+    <path d="M32 3C41 14 41 31 32 43 23 31 23 14 32 3Z"/>
+    <path d="M32 43C17 41 7 31 5 17 18 19 27 28 32 43Z" opacity=".8"/>
+    <path d="M32 43C47 41 57 31 59 17 46 19 37 28 32 43Z" opacity=".8"/>
+    <path d="M32 44C16 47 5 43 1 35 11 32 24 36 32 44Z" opacity=".55"/>
+    <path d="M32 44C48 47 59 43 63 35 53 32 40 36 32 44Z" opacity=".55"/>
+  </symbol>
+</svg>
+
+<!-- 1. CABEÇALHO -->
+<header>
+  <div class="container nav">
+    <a href="#inicio" class="logo" aria-label="Mara Alves Nails - início">
+      <svg class="lotus" aria-hidden="true"><use href="#lotus"/></svg><span>Mara Alves Nails</span>
+    </a>
+    <ul class="menu" id="menu">
+      <li><a href="#inicio">Início</a></li><li><a href="#servicos">Serviços</a></li>
+      <li><a href="#galeria">Galeria</a></li><li><a href="#sobre">Sobre</a></li>
+      <li><a href="#local">Localização</a></li><li><a href="#contato">Contato</a></li>
+    </ul>
+    <a href="#agendar" class="btn btn-principal">Agendar horário</a>
+    <button class="hamb" id="hamb" aria-label="Abrir menu" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<main>
+<!-- 2. INÍCIO -->
+<section id="inicio">
+  <div class="container hero">
+    <div>
+      <span class="selo">Sobradinho - DF • Atendimento com hora marcada</span>
+      <h1>Unhas que transformam suas mãos</h1>
+      <p>Alongamento em fibra de vidro, molde F1 e pedicure em gel, feitos com cuidado, para unhas resistentes, bonitas e com a sua cara.</p>
+      <div class="botoes">
+        <a class="btn btn-principal" data-wa="Olá, Mara! Vim pelo site e quero agendar um horário.">Agendar pelo WhatsApp</a>
+        <a class="btn btn-contorno" href="#servicos">Ver serviços</a>
+      </div>
+      <div class="chips"><span class="chip">📍 Quadra 06, Sobradinho - DF</span><span class="chip">💅 Mãos e pés</span></div>
+    </div>
+    <div class="fotos">
+  <img class="foto-unha" src="img3.jpeg" alt="Unhas feitas pela Mara Alves, nail designer em Sobradinho">
+  <img class="foto-mara" src="img.jpeg" alt="Mara Alves, designer de unhas">
+  <div class="agenda">
+    <small>Agenda aberta</small>
+    <strong>Garanta seu horário</strong>
+  </div>
+</div>
+  </div>
+</section>
+
+<!-- 3. SERVIÇOS -->
+<section id="servicos" class="fundo-rosa">
+  <div class="container">
+    <div class="titulo-secao">
+      <span class="script">Cuidado em cada detalhe</span><h2>Serviços</h2>
+      <div class="divisor"><svg class="lotus"><use href="#lotus"/></svg></div>
+    </div>
+    <div class="grade tres" id="lista-servicos"></div>
+  </div>
+</section>
+
+<!-- 4. SUA UNHA É ASSIM? -->
+<section id="especialidades">
+  <div class="container">
+    <div class="titulo-secao">
+      <span class="script">Minha especialidade</span><h2>Sua unha é assim?</h2>
+      <p>Cada unha tem uma história. Eu cuido da sua com paciência e sem julgamento.</p>
+      <div class="divisor"><svg class="lotus"><use href="#lotus"/></svg></div>
+    </div>
+    <div class="grade quatro" id="lista-problemas"></div>
+  </div>
+</section>
+
+<!-- 5. GALERIA -->
+<section id="galeria" class="fundo-rosa">
+  <div class="container">
+    <div class="titulo-secao">
+      <span class="script">Trabalhos reais</span><h2>Galeria</h2>
+      <div class="divisor"><svg class="lotus"><use href="#lotus"/></svg></div>
+    </div>
+    <div class="filtros" id="filtros"></div>
+    <div class="galeria" id="galeria-grade"></div>
+  </div>
+</section>
+
+<!-- 6. SOBRE -->
+<section id="sobre">
+  <div class="container sobre">
+    <!-- EDITAR AQUI: troque pela foto dela (ex.: foto1.jpg ou uma foto de perfil) -->
+    <img src="img2.jpeg" alt="Mara Alves, nail designer" loading="lazy" width="800" height="1000">
+    <div>
+      <span class="script">Prazer, eu sou a Mara</span>
+      <h2>Sobre a Mara</h2>
+      <p>Sou nail designer, empreendedora e mãe. Transformei o meu amor por unhas em profissão e atendo com hora marcada, para que cada cliente tenha tempo, atenção e um resultado de que se orgulhe.</p>
+      <div class="difs">
+        <div class="dif"><strong>Atendimento individual</strong><br>Hora marcada, sem pressa e sem fila de espera.</div>
+        <div class="dif"><strong>Biossegurança</strong><br>Materiais esterilizados e descartáveis, para o seu cuidado ser seguro.</div>
+        <div class="dif"><strong>Unhas com a sua cara</strong><br>Do natural ao colorido, o formato e o estilo são escolhidos junto com você.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. AGENDAMENTO -->
+<section id="agendar" class="fundo-rosa">
+  <div class="container">
+    <div class="titulo-secao">
+      <span class="script">Simples e rápido</span><h2>Como funciona o agendamento</h2>
+      <div class="divisor"><svg class="lotus"><use href="#lotus"/></svg></div>
+    </div>
+    <div class="passos">
+      <div class="passo"><b>1</b><strong>Escolha o serviço</strong><p>Veja as opções acima.</p></div>
+      <div class="passo"><b>2</b><strong>Mande pelo WhatsApp</strong><p>Preencha o formulário abaixo.</p></div>
+      <div class="passo"><b>3</b><strong>Confirme seu horário</strong><p>A Mara responde e combina com você.</p></div>
+    </div>
+    <form id="form-agenda">
+      <label>Seu nome<input type="text" id="f-nome" required autocomplete="name"></label>
+      <label>Serviço<select id="f-servico" required></select></label>
+      <div class="duas">
+        <label>Dia preferido<input type="text" id="f-dia" placeholder="Ex.: sexta-feira" required></label>
+        <label>Horário preferido<input type="text" id="f-hora" placeholder="Ex.: à tarde" required></label>
+      </div>
+      <label>Observação (opcional)<textarea id="f-obs" placeholder="Conte como estão suas unhas ou o que você imagina"></textarea></label>
+      <button class="btn btn-principal" type="submit">Enviar pelo WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+<!-- 8. LOCALIZAÇÃO E CONTATO -->
+<section id="local">
+  <div class="container local">
+    <div id="contato">
+      <span class="script">Venha me visitar</span>
+      <h2>Localização e contato</h2>
+      <p style="margin-top:12px;color:var(--texto-suave)">📍 <span id="end-texto"></span></p>
+      <div class="contatos">
+        <a class="btn btn-principal" id="btn-rota" target="_blank" rel="noopener">Como chegar</a>
+        <a class="btn btn-contorno" id="btn-wa" target="_blank" rel="noopener"></a>
+        <a class="btn btn-contorno" id="btn-insta" target="_blank" rel="noopener"></a>
+      </div>
+      <!-- EDITAR AQUI: se tiver horários de atendimento, escreva aqui -->
+    </div>
+    <div class="mapa" style="position:relative;height:380px;width:100%;overflow:hidden;border-radius:20px">
+  <iframe title="Mapa: Quadra 06, Sobradinho - DF" referrerpolicy="no-referrer-when-downgrade"
+    style="position:absolute;top:0;left:0;width:100%!important;height:100%!important;border:0;display:block"
+    src="https://www.google.com/maps?q=Quadra+06,+Sobradinho+-+DF&output=embed"></iframe>
+</div>
+  </div>
+</section>
+
+<!-- (Depoimentos: só entram com relatos reais) -->
+<!-- EDITAR AQUI: colar print/relato real de cliente -->
+
+<!-- 9. PERGUNTAS FREQUENTES -->
+<section id="faq" class="fundo-rosa">
+  <div class="container">
+    <div class="titulo-secao"><h2>Perguntas frequentes</h2>
+      <div class="divisor"><svg class="lotus"><use href="#lotus"/></svg></div></div>
+    <!-- EDITAR AQUI: confirme cada resposta com a Mara -->
+    <details><summary>Quanto tempo dura o alongamento?</summary><p>A duração varia de pessoa para pessoa. <!-- EDITAR AQUI --> Combine com a Mara no atendimento.</p></details>
+    <details><summary>De quanto em quanto tempo devo fazer a manutenção?</summary><p>Em geral, a manutenção é feita de tempos em tempos para manter as unhas bonitas e seguras. <!-- EDITAR AQUI: prazo, ex.: a cada 20 dias --> Peça a orientação ideal para o seu caso.</p></details>
+    <details><summary>Você atende unhas roídas?</summary><p>Sim! Unhas roídas são uma das minhas especialidades, e você será atendida com todo o cuidado.</p></details>
+    <details><summary>Quais as formas de pagamento?</summary><p><!-- EDITAR AQUI: ex.: Pix, dinheiro, cartão --> Pergunte pelo WhatsApp as formas de pagamento aceitas.</p></details>
+    <details><summary>Preciso pagar sinal para reservar o horário?</summary><p><!-- EDITAR AQUI: valor e regra do sinal --> Combine a reserva pelo WhatsApp.</p></details>
+    <details><summary>E se eu atrasar ou precisar faltar?</summary><p><!-- EDITAR AQUI: regra de atraso e cancelamento --> Avise com antecedência pelo WhatsApp para podermos reorganizar a agenda.</p></details>
+  </div>
+</section>
+</main>
+
+<!-- 10. RODAPÉ -->
+<footer>
+  <div class="container">
+    <a href="#inicio" class="logo"><svg class="lotus" aria-hidden="true"><use href="#lotus"/></svg><span>Mara Alves Nails</span></a>
+    <ul>
+      <li><a href="#inicio">Início</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#galeria">Galeria</a></li>
+      <li><a href="#sobre">Sobre</a></li><li><a href="#local">Localização</a></li>
+    </ul>
+    <p><a id="rod-insta" target="_blank" rel="noopener"></a></p>
+    <p id="rod-end"></p>
+    <small>© <span id="ano"></span> Mara Alves Nails. Todos os direitos reservados.</small>
+  </div>
+</footer>
+
+<!-- 11. BOTÕES FIXOS -->
+<a class="wa-flutuante" data-wa="Olá, Mara! Vim pelo site." aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14c-.2.6-1.300 1.200-1.800 1.200-.5.100-1 .2-3.300-.7-2.800-1.100-4.600-4-4.700-4.200-.1-.2-1.100-1.500-1.100-2.800s.7-2 1-2.300c.2-.3.500-.3.700-.3h.5c.2 0 .4 0 .6.500l.8 2c.1.200.1.400 0 .5l-.4.600c-.1.200-.3.300-.1.600.2.300.8 1.300 1.700 2.100 1.100 1 2.100 1.300 2.400 1.400.3.100.5.100.6-.1l.9-1.100c.2-.2.400-.2.600-.1l1.900.9c.3.100.5.200.5.300.1.200.1.800-.1 1.400Z"/></svg>
+</a>
+<div class="barra-fixa"><a class="btn btn-principal" href="#agendar">Agendar horário</a></div>
+
+<!-- Ampliar foto da galeria -->
+<div class="lightbox" id="lightbox"><button aria-label="Fechar">×</button><img alt="" id="lightbox-img"></div>
+
+<script>
+/* ===== DADOS PRINCIPAIS (edite aqui) ===== */
+const CONFIG = {
+  nome: "Mara Alves Nails",
+  whatsapp: "5561992459391",          // EDITAR AQUI: confirmar o número (55 + DDD + número, só dígitos)
+  whatsappTexto: "(61) 99245-9391",
+  instagram: "mara_snaildesigner",
+  endereco: "Quadra 06, Sobradinho - DF"
+};
+
+/* preco vazio ("") mostra "a partir de R$ ___". Para colocar preço, escreva só o número: "120" */
+const SERVICOS = [
+  { nome:"Alongamento em fibra de vidro", desc:"Para quem quer unhas longas, leves e resistentes.", preco:"", duracao:"cerca de 2h30" },   // EDITAR AQUI
+  { nome:"Molde F1",                      desc:"Para quem busca um formato alongado e uniforme, com acabamento perfeito.", preco:"", duracao:"cerca de 2h30" }, // EDITAR AQUI
+  { nome:"Banho de gel",                  desc:"Para quem tem unhas naturais e quer brilho e proteção.", preco:"", duracao:"cerca de 1h30" },          // EDITAR AQUI
+  { nome:"Blindagem",                     desc:"Para quem quer fortalecer a unha natural e deixá-la mais resistente.", preco:"", duracao:"cerca de 1h30" }, // EDITAR AQUI
+  { nome:"Acrílico",                      desc:"Para quem gosta de alongamento firme e duradouro.", preco:"", duracao:"cerca de 2h30" },             // EDITAR AQUI
+  { nome:"Pedicure em gel (mãos e pés)",  desc:"Para quem quer pés e mãos bem cuidados, com esmaltação que dura.", preco:"", duracao:"cerca de 2h" }   // EDITAR AQUI
+];
+
+/* Cards "Sua unha é assim?" - 'servico' é o nome (ou parte) de um serviço acima */
+const PROBLEMAS = [
+  { titulo:"Unhas roídas",          texto:"Sem vergonha: vamos criar unhas bonitas e ajudar você a deixar de roer.", servico:"fibra" },
+  { titulo:"Unhas convexas",        texto:"Cuido do formato com técnica para um resultado alinhado e elegante.", servico:"Molde F1" },
+  { titulo:"Unhas naturais fracas", texto:"Proteção e força para você deixar suas unhas crescerem saudáveis.", servico:"Blindagem" },
+  { titulo:"Manutenção vencida",    texto:"A unha já passou do prazo? Vamos renová-la e deixá-la nova de novo.", servico:"fibra" }
+];
+
+/* Galeria: arquivo, estilo (usado no filtro) e legenda */
+const GALERIA = [
+  { arq:"foto2.jpg", estilo:"Francesinha",          legenda:"Francesinha em fibra de vidro" },        // EDITAR AQUI: ajuste conforme cada foto
+  { arq:"foto3.jpg", estilo:"Nude e baby boomer",   legenda:"Nude com baby boomer" },
+  { arq:"foto4.jpg", estilo:"Cores fortes",         legenda:"Cores fortes em gel" },
+  { arq:"foto5.jpg", estilo:"Francesinha",          legenda:"Francesinha com molde F1" },
+  { arq:"foto6.jpg", estilo:"Nude e baby boomer",   legenda:"Nude rosado em banho de gel" },
+  { arq:"foto7.jpg", estilo:"Cores fortes",         legenda:"Cor marcante em acrílico" },
+  { arq:"foto8.jpg", estilo:"Pés",                  legenda:"Pedicure em gel" }
+];
+const ESTILOS = ["Todos","Francesinha","Nude e baby boomer","Cores fortes","Pés"];
+
+/* ===== DAQUI PARA BAIXO É O FUNCIONAMENTO ===== */
+const $ = id => document.getElementById(id);
+const linkWA = msg => `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(msg)}`;
+const precoTexto = p => p ? `R$ ${p}` : "a partir de R$ ___";   // EDITAR AQUI (preços ficam no array SERVICOS)
+
+// Links de WhatsApp (qualquer elemento com data-wa)
+document.querySelectorAll("[data-wa]").forEach(el => { el.href = linkWA(el.dataset.wa); el.target = "_blank"; el.rel = "noopener"; });
+
+// Cards de serviços e lista do formulário
+SERVICOS.forEach(s => {
+  $("lista-servicos").insertAdjacentHTML("beforeend",
+    `<article class="card"><h3>${s.nome}</h3><p>${s.desc}</p>
+     <span class="meta">⏱ ${s.duracao}</span><span class="preco">${precoTexto(s.preco)}</span>
+     <button class="btn btn-principal" data-servico="${s.nome}">Quero esse</button></article>`);
+  $("f-servico").insertAdjacentHTML("beforeend", `<option>${s.nome}</option>`);
+});
+
+// Escolhe o serviço e vai para o formulário
+function irParaAgenda(nomeServico, obs){
+  const opcao = [...$("f-servico").options].find(o => o.text.toLowerCase().includes(nomeServico.toLowerCase()));
+  if(opcao) $("f-servico").value = opcao.text;
+  if(obs) $("f-obs").value = obs;
+  $("agendar").scrollIntoView({behavior:"smooth"});
+}
+$("lista-servicos").addEventListener("click", e => { const b = e.target.closest("[data-servico]"); if(b) irParaAgenda(b.dataset.servico); });
+
+// Cards de problemas
+PROBLEMAS.forEach((p,i) => {
+  $("lista-problemas").insertAdjacentHTML("beforeend",
+    `<article class="card"><h3>${p.titulo}</h3><p>${p.texto}</p>
+     <button class="btn btn-contorno" data-prob="${i}">Quero agendar</button></article>`);
+});
+$("lista-problemas").addEventListener("click", e => {
+  const b = e.target.closest("[data-prob]"); if(!b) return;
+  const p = PROBLEMAS[b.dataset.prob];
+  irParaAgenda(p.servico, `Minha unha é: ${p.titulo.toLowerCase()}.`);
+});
+
+// Galeria com filtro
+function mostrarGaleria(estilo){
+  $("galeria-grade").innerHTML = GALERIA.filter(f => estilo==="Todos" || f.estilo===estilo).map(f =>
+    `<button class="foto" data-src="${f.arq}" data-alt="${f.legenda}">
+       <img src="${f.arq}" alt="${f.legenda}" loading="lazy" width="400" height="400" onerror="this.style.opacity=0"><span>${f.legenda}</span></button>`).join("");
+}
+ESTILOS.forEach((e,i) => {
+  const b = document.createElement("button");
+  b.className = "filtro" + (i===0 ? " ativo" : ""); b.textContent = e;
+  b.onclick = () => { document.querySelectorAll(".filtro").forEach(x => x.classList.remove("ativo")); b.classList.add("ativo"); mostrarGaleria(e); };
+  $("filtros").appendChild(b);
+});
+mostrarGaleria("Todos");
+
+// Foto grande (lightbox)
+$("galeria-grade").addEventListener("click", e => {
+  const f = e.target.closest(".foto"); if(!f) return;
+  $("lightbox-img").src = f.dataset.src; $("lightbox-img").alt = f.dataset.alt; $("lightbox").classList.add("aberto");
+});
+$("lightbox").addEventListener("click", () => $("lightbox").classList.remove("aberto"));
+document.addEventListener("keydown", e => { if(e.key==="Escape") $("lightbox").classList.remove("aberto"); });
+
+// Formulário -> WhatsApp
+$("form-agenda").addEventListener("submit", e => {
+  e.preventDefault();
+  const obs = $("f-obs").value.trim();
+  const msg = `Olá, Mara! Quero agendar um horário 💅\n\n*Nome:* ${$("f-nome").value}\n*Serviço:* ${$("f-servico").value}\n*Dia preferido:* ${$("f-dia").value}\n*Horário preferido:* ${$("f-hora").value}` + (obs ? `\n*Observação:* ${obs}` : "");
+  window.open(linkWA(msg), "_blank");
+});
+
+// Menu hambúrguer
+$("hamb").onclick = () => { const a = $("menu").classList.toggle("aberto"); $("hamb").setAttribute("aria-expanded", a); };
+$("menu").addEventListener("click", e => { if(e.target.tagName==="A") $("menu").classList.remove("aberto"); });
+
+// Preenche dados de contato, rodapé e ano
+$("end-texto").textContent = CONFIG.endereco;
+$("rod-end").textContent = CONFIG.endereco;
+$("btn-rota").href = "https://www.google.com/maps/dir/?api=1&destination=" + encodeURIComponent(CONFIG.endereco);
+$("btn-wa").href = linkWA("Olá, Mara!"); $("btn-wa").textContent = "WhatsApp " + CONFIG.whatsappTexto;
+$("btn-insta").href = "https://instagram.com/" + CONFIG.instagram; $("btn-insta").textContent = "Instagram @" + CONFIG.instagram;
+$("rod-insta").href = "https://instagram.com/" + CONFIG.instagram; $("rod-insta").textContent = "@" + CONFIG.instagram;
+$("ano").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
